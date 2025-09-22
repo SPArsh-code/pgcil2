@@ -45,12 +45,13 @@ def process_with_azure_openai(extracted_text):
     prompt = (
         "The following text contains invoice details. "
         "Extract fields in valid JSON only. No explanation. "
-        "Header: BILLING_NAME, INVOICE_NUMBER, INVOICE_DATE, VENDOR_GSTN, "
-        "VENDOR_NAME, IRN, CGST, SGST, IGST, GSTIN, TOTAL_AMOUNT, TOTAL_TAX_AMOUNT. "
-        "Item: HSN, NAME, QUANTITY, UNIT_PRICE, AMOUNT. "
-        "Use {\"Header\": {...}, \"Item\": [{...}]} and null for missing values. "
+        "Header: Date, VendorName, BillingName, TotalAmount, InvoiceNumber, IRN, "
+        "GSTN, VendorGSTN, Sgst, Cgst, Igst, TotalTaxAmount. "
+        "LineItems: Name, HSN, Quantity, UnitPrice, Amount. "
+        "Use {\"Header\": {...}, \"LineItems\": [{...}]} and null for missing values. "
         f"Text:\n{extracted_text}"
     )
+
     response = azure_client.chat.completions.create(
         model=AZURE_OPENAI_DEPLOYMENT,
         messages=[
