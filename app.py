@@ -17,8 +17,8 @@ app = Flask(__name__)
 
 # Azure OpenAI configuration (from environment variables)
 
-AZURE_OPENAI_ENDPOINT = "https://rohit-mfksfwzi-eastus2.cognitiveservices.azure.com/openai/deployments/gpt-5-chat/chat/completions?api-version=2025-01-01-preview/"
-AZURE_OPENAI_API_KEY = "6q0eh5JfllAK2zCFmr91EUQgSRyZPpW34yrPmxFSYXbrh1rJ6tm0JQQJ99BIACHYHv6XJ3w3AAAAACOGJEGO"
+AZURE_OPENAI_ENDPOINT = "https://rohit-ervices.azure.com/openai/deployments/gpt-5-chat/chat/completions?api-version=2025-01-01-preview/"
+AZURE_OPENAI_API_KEY = "6q0eh5JfllAK2zCFmrrJ6tm0JQQJ99BIACHYHv6XJ3w3AAAAACOGJEGO"
 AZURE_OPENAI_DEPLOYMENT = "gpt-5-chat"
 API_VERSION = "2024-12-01-preview"
 
