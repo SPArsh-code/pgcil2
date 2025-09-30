@@ -1,4 +1,5 @@
-flask
-requests
+Flask
 openai
-gunicorn
+pytesseract
+pdf2image
+Pillow
